@@ -1,0 +1,13 @@
+Metric,Custom CNN,MobileNetV2
+Training Accuracy (Final),3.12%,60.84%
+Training Accuracy (Best),3.12%,60.84%
+Training Loss (Final),4.5937,2.1786
+Training Loss (Min),4.5937,2.1786
+Validation Accuracy (Final),2.79%,69.98%
+Validation Accuracy (Best),2.93%,70.17%
+Validation Loss (Final),4.5694,1.8213
+Validation Loss (Min),4.5677,1.8213
+Top-1 Accuracy,2.79%,69.98%
+Top-3 Accuracy,7.19%,89.44%
+Top-5 Accuracy,12.27%,93.35%
+F1-Score (Macro),0.77%,68.43%

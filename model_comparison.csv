@@ -1,0 +1,9 @@
+Metric,Custom CNN,MobileNetV2 (Frozen),MobileNetV2 (Fine-tuned)
+Accuracy,2.79%,69.98%,64.74%
+Precision (Macro),0.64%,71.94%,67.68%
+Recall (Macro),2.35%,69.49%,63.29%
+F1-Score (Macro),0.77%,68.43%,62.12%
+Top-3 Accuracy,7.19%,89.44%,86.55%
+Top-5 Accuracy,12.27%,93.35%,91.88%
+Final Val Accuracy,2.93%,70.17%,64.74%
+Min Val Loss,4.5677,1.8213,2.4509
